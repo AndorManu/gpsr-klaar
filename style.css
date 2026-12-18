@@ -138,3 +138,12 @@ section[id]{scroll-margin-top:16px}
 .val-out .bad{color:var(--offline)}
 .val-out .bad::before{content:"\2715  "}
 @media (max-width:860px){.val-grid{grid-template-columns:1fr}}
+
+/* article pages */
+.carton-slim{padding:40px 0 48px}
+.brand a{text-decoration:none}
+.article{max-width:760px;padding-top:32px;padding-bottom:64px}
+.article h2{margin-top:1.4em}
+.article li{margin:8px 0}
+.cta-box{background:var(--sticker);border:1.5px solid var(--print);border-radius:6px;padding:22px;margin:36px 0}
+.cta-box p{margin-top:0}
