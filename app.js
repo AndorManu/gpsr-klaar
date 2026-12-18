@@ -139,6 +139,6 @@
     else if (/^(https?:\/\/)?(www\.)?[^\s\/]+\.[a-z]{2,}\/?$/i.test(contact)) contactMsg = 'Alleen een algemene website, dat telt niet';
     checks.push([contactMsg, contactOk]);
     out.innerHTML = checks.map(([t, ok]) => '<li class="' + (ok ? 'ok' : 'bad') + '">' + t + '</li>').join('') +
-      '<li>' + (checks.every((c) => c[1]) ? 'Ziet er compleet uit. Vul hetzelfde ook in voor de EU-verantwoordelijke.' : 'Vul aan wat rood is, of laat het ons doen.') + '</li>';
+      '<li>' + (checks.every((c) => c[1]) ? 'Ziet er compleet uit. Zit de fabrikant buiten de EU? Vul dan ook de EU-verantwoordelijke in.' : 'Vul aan wat rood is, of laat het ons doen.') + '</li>';
   });
 })();
