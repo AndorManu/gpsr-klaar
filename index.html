@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GPSR Klaar: check of je bol.com-artikel offline gaat</title>
+<meta name="description" content="Gratis GPSR-check voor bol.com-partners. Zie in een minuut welke fabrikantgegevens, EU-verantwoordelijke of Nederlandse waarschuwingen ontbreken. Daarna vullen wij het voor je in, vaste prijs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#check">Naar de check</a>
+
+<header class="carton">
+  <div class="wrap hero">
+    <div class="hero-text">
+      <p class="brand">GPSR KLAAR <span>door Manu Digital</span></p>
+      <h1>Gaat je bol-artikel offline door GPSR?</h1>
+      <p class="lede">Sinds maart 2026 haalt bol artikelen offline zonder fabrikantgegevens, en sinds april ook zonder EU-verantwoordelijke. Check in een minuut wat er bij jouw product ontbreekt. Daarna vullen wij het voor je in.</p>
+      <a class="btn btn-dark" href="#check">Start de gratis check</a>
+      <p class="small">Geen account nodig. Je antwoorden blijven in je browser.</p>
+    </div>
+    <div class="sticker-slot" aria-hidden="false">
+      <div class="tape" aria-hidden="true"></div>
+      <figure class="sticker" id="sticker" aria-live="polite" aria-label="Productsticker met je GPSR-gegevens">
+        <figcaption class="sticker-head">
+          <span>PRODUCTVEILIGHEID</span>
+          <svg class="tri" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 1 23 21H1z" fill="#F2C200" stroke="#151515" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 8v6M12 16.5v1.5" stroke="#151515" stroke-width="2" stroke-linecap="round"/></svg>
+        </figcaption>
+        <dl class="fields">
+          <div class="f" data-key="cat"><dt>Categorie</dt><dd>?</dd></div>
+          <div class="f" data-key="maker"><dt>Fabrikant</dt><dd>?</dd></div>
+          <div class="f" data-key="contact"><dt>Post- en e-mailadres</dt><dd>?</dd></div>
+          <div class="f" data-key="eu"><dt>EU-verantwoordelijke</dt><dd>?</dd></div>
+          <div class="f" data-key="id"><dt>Productidentificatie</dt><dd>?</dd></div>
+          <div class="f" data-key="warn"><dt>Waarschuwingen (NL)</dt><dd>?</dd></div>
+        </dl>
+        <div class="barcode" aria-hidden="true"></div>
+        <p class="stamp" id="stamp" hidden></p>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="shelf" id="check" aria-labelledby="check-h">
+  <div class="wrap check-grid">
+    <form id="checker" class="checker" novalidate>
+      <h2 id="check-h">De check, voor een product</h2>
+      <p class="muted">Kies bij elke vraag wat klopt. De sticker vult zich mee.</p>
+
+      <fieldset>
+        <legend>1. Wat voor product is het?</legend>
+        <label class="opt"><input type="radio" name="cat" value="huis"> Huis, tuin, keuken of opbergen</label>
+        <label class="opt"><input type="radio" name="cat" value="sport"> Sport, vrije tijd, dier of auto-accessoire</label>
+        <label class="opt"><input type="radio" name="cat" value="textiel"> Textiel, tassen of sieraden zonder batterij</label>
+        <label class="opt"><input type="radio" name="cat" value="special"> Iets met stekker, batterij, led of app</label>
+        <label class="opt"><input type="radio" name="cat" value="special"> Speelgoed, baby, cosmetica, voeding, kaarsen of medisch</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Waar zit de fabrikant?</legend>
+        <label class="opt"><input type="radio" name="eu" value="in"> In de EU</label>
+        <label class="opt"><input type="radio" name="eu" value="out"> Buiten de EU (bijvoorbeeld China)</label>
+        <label class="opt"><input type="radio" name="eu" value="unknown"> Weet ik niet</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Heb je de naam van de fabrikant, met postadres en e-mail of contactlink?</legend>
+        <label class="opt"><input type="radio" name="maker" value="yes"> Ja, alle drie</label>
+        <label class="opt"><input type="radio" name="maker" value="part"> Deels, bijvoorbeeld alleen de naam</label>
+        <label class="opt"><input type="radio" name="maker" value="no"> Nee</label>
+      </fieldset>
+
+      <fieldset id="q-rep">
+        <legend>4. Heb je een verantwoordelijke marktdeelnemer in de EU, met naam, adres en e-mail?</legend>
+        <label class="opt"><input type="radio" name="rep" value="yes"> Ja</label>
+        <label class="opt"><input type="radio" name="rep" value="no"> Nee</label>
+        <label class="opt"><input type="radio" name="rep" value="unknown"> Wat is dat?</label>
+        <p class="hint">Nodig als de fabrikant buiten de EU zit. Dat kan de importeur zijn, dus soms ben jij het zelf.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. Kan een koper het product herkennen aan typenummer, batch of EAN, plus een foto?</legend>
+        <label class="opt"><input type="radio" name="id" value="yes"> Ja</label>
+        <label class="opt"><input type="radio" name="id" value="no"> Nee of weet ik niet</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>6. Staan de waarschuwingen en veiligheidsinformatie in het Nederlands bij je artikel?</legend>
+        <label class="opt"><input type="radio" name="warn" value="yes"> Ja, letterlijk zoals op etiket of handleiding</label>
+        <label class="opt"><input type="radio" name="warn" value="en"> Alleen in het Engels of Chinees</label>
+        <label class="opt"><input type="radio" name="warn" value="no"> Nee, er staat niks</label>
+      </fieldset>
+
+      <div class="result" id="result" role="status" aria-live="polite">
+        <p class="muted">Beantwoord de vragen om je uitslag te zien.</p>
+      </div>
+    </form>
+    <aside class="follow" aria-hidden="true"><div class="follow-inner" id="follow"></div></aside>
+  </div>
+</section>
+
+<section class="packs" id="prijzen" aria-labelledby="packs-h">
+  <div class="wrap">
+    <h2 id="packs-h">Wij vullen het in, vaste prijs</h2>
+    <p class="muted narrow">Per product krijg je de gegevens zo dat je ze in bol kunt plakken: fabrikant, adressen, productidentificatie en de waarschuwingen in goed Nederlands, op basis van het etiket, de handleiding en de leveranciersgegevens die jij aanlevert. We verzinnen geen waarschuwingen: we halen ze uit die stukken, zetten ze om naar goed Nederlands en markeren wat er nog ontbreekt. Elk product wordt door een mens nagekeken.</p>
+    <div class="box-row">
+      <article class="box">
+        <p class="box-print">EERSTE PRODUCT</p>
+        <p class="price">Gratis</p>
+        <p>Stuur een product, wij leveren het compleet terug. Zo zie je wat je krijgt.</p>
+      </article>
+      <article class="box">
+        <p class="box-print">TOT 10 PRODUCTEN</p>
+        <p class="price">&euro; 79</p>
+        <p>Binnen 3 werkdagen. Een correctieronde inbegrepen.</p>
+      </article>
+      <article class="box">
+        <p class="box-print">TOT 50 PRODUCTEN</p>
+        <p class="price">&euro; 249</p>
+        <p>Binnen 7 werkdagen. Aangeleverd als spreadsheet voor een bulkupload.</p>
+      </article>
+    </div>
+    <p class="small">Prijzen exclusief eventuele btw. Meer dan 50 producten: vraag een prijs.</p>
+  </div>
+</section>
+
+<section class="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">Zo werkt het</h2>
+    <ol class="steps">
+      <li><strong>Je stuurt je EAN's of productlinks,</strong> met foto's van etiket en handleiding en wat je van je leverancier weet.</li>
+      <li><strong>Wij zoeken uit wat er ontbreekt</strong> en schrijven de gegevens en waarschuwingen per product uit.</li>
+      <li><strong>Je krijgt een bestand terug</strong> dat je in bol invult of uploadt. Mis je een EU-verantwoordelijke, dan zeggen we hoe je er een regelt.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="not" aria-labelledby="not-h">
+  <div class="wrap">
+    <h2 id="not-h">Wat we niet doen</h2>
+    <ul class="plain">
+      <li>We zijn geen juridisch adviseur. Jij blijft verantwoordelijk voor je product.</li>
+      <li>We treden niet op als EU-verantwoordelijke voor je fabrikant.</li>
+      <li>Speelgoed, babyartikelen, cosmetica, voeding, kaarsen, medische producten en alles met stekker, batterij of led hebben eigen regels. Daar nemen we geen opdrachten voor aan.</li>
+      <li>We verzinnen geen veiligheidsinformatie. Wat je leverancier niet levert, markeren we als ontbrekend.</li>
+      <li>We testen je product niet en geven geen CE-markering.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 id="contact-h">Stuur je eerste product</h2>
+      <p>Vul in wat je hebt. Er opent een mail naar ons met je checkuitslag erin, die je zelf verstuurt.</p>
+      <p class="small">Of mail direct naar <a href="mailto:manudigital.company@gmail.com">manudigital.company@gmail.com</a>.</p>
+    </div>
+    <form id="order" class="order" novalidate>
+      <div class="field">
+        <label for="o-name">Je naam</label>
+        <input id="o-name" name="name" type="text" autocomplete="name" required>
+        <p class="err" id="e-name" hidden>Vul je naam in, dan weten we wie je bent.</p>
+      </div>
+      <div class="field">
+        <label for="o-shop">Winkelnaam op bol</label>
+        <input id="o-shop" name="shop" type="text" autocomplete="organization">
+      </div>
+      <div class="field">
+        <label for="o-products">Hoeveel producten?</label>
+        <select id="o-products" name="products">
+          <option>1 (gratis)</option>
+          <option>Tot 10</option>
+          <option>Tot 50</option>
+          <option>Meer dan 50</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="o-ean">EAN of link van het eerste product</label>
+        <input id="o-ean" name="ean" type="text" inputmode="text" required>
+        <p class="err" id="e-ean" hidden>Zet hier een EAN of bol-link, zodat we weten om welk product het gaat.</p>
+      </div>
+      <button class="btn btn-dark" type="submit">Open de mail</button>
+      <p class="small" id="order-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>GPSR Klaar is een dienst van Manu Digital, Amsterdam. Gebaseerd op de Europese verordening algemene productveiligheid (EU 2023/988) en de <a href="https://partnerplatform.bol.com/nl/idp/gpsr">GPSR-pagina van bol</a>. Geen juridisch advies.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
