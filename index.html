@@ -72,6 +72,7 @@
         <label class="opt"><input type="radio" name="maker" value="yes"> Ja, alle drie</label>
         <label class="opt"><input type="radio" name="maker" value="part"> Deels, bijvoorbeeld alleen de naam</label>
         <label class="opt"><input type="radio" name="maker" value="no"> Nee</label>
+        <p class="hint">bol wil straat met huisnummer, postcode, plaats en land, plus een e-mailadres of een directe link naar een contactpagina. Een algemene website telt niet.</p>
       </fieldset>
 
       <fieldset id="q-rep">
@@ -100,6 +101,22 @@
       </div>
     </form>
     <aside class="follow" aria-hidden="true"><div class="follow-inner" id="follow"></div></aside>
+  </div>
+</section>
+
+<section class="validate" id="gegevens" aria-labelledby="val-h">
+  <div class="wrap val-grid">
+    <div>
+      <h2 id="val-h">Klopt je fabrikantadres?</h2>
+      <p>Veel artikelen gaan offline omdat het adres net niet compleet is. Plak hier wat je van je leverancier hebt. We checken het op de punten die bol noemt. Er wordt niks verstuurd.</p>
+    </div>
+    <form id="val" class="order" novalidate>
+      <div class="field"><label for="v-name">Naam fabrikant of merkhouder</label><input id="v-name" type="text" autocomplete="off"></div>
+      <div class="field"><label for="v-addr">Postadres (een of meer regels)</label><textarea id="v-addr" rows="3"></textarea></div>
+      <div class="field"><label for="v-contact">E-mail of link naar contactpagina</label><input id="v-contact" type="text" inputmode="email" autocomplete="off"></div>
+      <button class="btn btn-dark" type="submit">Controleer</button>
+      <ul class="val-out" id="val-out" aria-live="polite"></ul>
+    </form>
   </div>
 </section>
 

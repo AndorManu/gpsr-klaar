@@ -116,4 +116,29 @@
     window.location.href = href;
     msg.textContent = 'Je mailprogramma opent nu. Gebeurt er niks? Mail dan direct naar manudigital.company@gmail.com.';
   });
+
+  // Address validator: checks bol's stated parts of a manufacturer address and contact.
+  const COUNTRIES = /\b(nederland|netherlands|belgi[eë]|belgium|deutschland|duitsland|germany|france|frankrijk|china|prc|hong kong|italy|itali[eë]|spain|spanje|poland|polen|united kingdom|uk|usa|united states|turkey|turkije|taiwan|vietnam|india|portugal|austria|oostenrijk|denmark|sweden|czech|ireland|luxembourg)\b/i;
+  const valForm = document.getElementById('val');
+  const out = document.getElementById('val-out');
+  valForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('v-name').value.trim();
+    const addr = document.getElementById('v-addr').value.trim();
+    const contact = document.getElementById('v-contact').value.trim();
+    const checks = [
+      ['Naam ingevuld', name.length > 1],
+      ['Straat met huisnummer', /[A-Za-z\u00C0-\u024F].*\d+|\d+.*[A-Za-z\u00C0-\u024F]{3,}/.test(addr) && /\d/.test(addr)],
+      ['Postcode', /\b\d{4}\s?[A-Z]{2}\b/i.test(addr) || /\b\d{5,6}\b/.test(addr) || /\b[A-Z]{1,2}\d[A-Z\d]?\s?\d[A-Z]{2}\b/i.test(addr)],
+      ['Plaats', addr.split(/[\n,]/).filter((p) => /[A-Za-z\u00C0-\u024F]{3,}/.test(p)).length >= 2],
+      ['Land genoemd', COUNTRIES.test(addr)],
+    ];
+    let contactOk = false, contactMsg = 'E-mail of directe contactlink';
+    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)) contactOk = true;
+    else if (/^https?:\/\/[^\s]+\/[^\s]*(contact|support|service|klantenservice|kontakt)/i.test(contact)) contactOk = true;
+    else if (/^(https?:\/\/)?(www\.)?[^\s\/]+\.[a-z]{2,}\/?$/i.test(contact)) contactMsg = 'Alleen een algemene website, dat telt niet';
+    checks.push([contactMsg, contactOk]);
+    out.innerHTML = checks.map(([t, ok]) => '<li class="' + (ok ? 'ok' : 'bad') + '">' + t + '</li>').join('') +
+      '<li>' + (checks.every((c) => c[1]) ? 'Ziet er compleet uit. Vul hetzelfde ook in voor de EU-verantwoordelijke.' : 'Vul aan wat rood is, of laat het ons doen.') + '</li>';
+  });
 })();

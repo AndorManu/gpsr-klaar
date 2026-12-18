@@ -126,3 +126,15 @@ section[id]{scroll-margin-top:16px}
   html{scroll-behavior:auto}
   *{transition:none!important;animation:none!important}
 }
+
+/* address validator */
+.val-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.field textarea{width:100%;padding:10px 12px;font:400 17px var(--body);border:1.5px solid #8a9096;border-radius:4px;resize:vertical}
+.field textarea:hover{border-color:var(--print)}
+.val-out{list-style:none;padding:0;margin:16px 0 0;font-family:var(--mono);font-size:14px}
+.val-out li{padding:6px 0;border-bottom:1px dashed #9aa0a6}
+.val-out .ok{color:var(--ok)}
+.val-out .ok::before{content:"\2713  "}
+.val-out .bad{color:var(--offline)}
+.val-out .bad::before{content:"\2715  "}
+@media (max-width:860px){.val-grid{grid-template-columns:1fr}}
