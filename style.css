@@ -157,3 +157,13 @@ section[id]{scroll-margin-top:16px}
 .faq details[open] summary::before{content:"\2212"}
 .faq summary:focus-visible{outline:3px solid var(--print);outline-offset:2px}
 .faq details p{margin:0 0 14px 1.4em}
+
+/* example */
+.example{padding:56px 0}
+.ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0 12px}
+.ex-card{background:var(--sticker);border:1.5px solid var(--print);border-radius:6px;padding:20px}
+.ex-before{border-style:dashed}
+.ex-card dl{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:6px 12px;margin:12px 0}
+.ex-card dt{font-family:var(--mono);font-size:13px;text-transform:uppercase;padding-top:2px}
+.ex-card dd{margin:0;overflow-wrap:anywhere}
+@media (max-width:860px){.ex-grid{grid-template-columns:1fr}.ex-card dl{grid-template-columns:1fr}.ex-card dd{margin-bottom:8px}}
